@@ -7,7 +7,7 @@ Once the DOM is ready, the script searches the pages for certain elements that c
 <h2>How to use</h2>
 Simply reference the lifeJacket.js script and invoke the function once the document is ready.
 <pre>
-&lt;script type="text/javascript" src="life-jacket.js"&gt;&lt;/script&gt;
+&lt;script type="text/javascript" src="lifeJacket.min.js"&gt;&lt;/script&gt;
 
 &lt;script type="text/javascript"&gt;
 	$(window).load(function(){
