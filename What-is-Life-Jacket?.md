@@ -1,0 +1,1 @@
+The goal of this collection is to help developers achieve a minimum level of 508 compliance, without the need to modify hundreds of lines of HTML.
