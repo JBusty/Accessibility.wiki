@@ -5,4 +5,4 @@ The goal of this project is to help developers achieve a minimum level of 508 co
 Once the DOM is ready, the script searches the pages for certain elements that contain missing attributes necessary for 508 compliance. The script will then add in a suitable value for said missing attribute, based off of a variety of factors. 
 
 <h2>How to use</h2>
-Simply reference the lifeJacket.js script, and then invoke the function once the document is ready
+Simply reference the lifeJacket.js script and invoke the function once the document is ready
